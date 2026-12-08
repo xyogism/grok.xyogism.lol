@@ -380,3 +380,43 @@ footer, .pagefoot {
 }
 .thm p { margin: 0; }
 .thm-head { font-style: italic; font-weight: 700; }
+
+/* ---- devOPA LaTeX styling pass, 2026-12-08 (CSS only; markup unchanged) ---- */
+
+/* maketitle: set the author a touch larger, as LaTeX sets \author at \large
+   under the \LARGE title; keep the symbol close to the title */
+.maketitle .mark { font-size: 2rem; margin-bottom: 0.5rem; }
+.maketitle .author { font-size: 1.08rem; margin-top: 0.15rem; }
+
+/* booktabs table: size the repo column to its content (tabular{ll}) so the repo
+   names stay on one line instead of breaking at their hyphens */
+table th:first-child, table td:first-child {
+  width: 1%;
+  white-space: nowrap;
+  hyphens: manual;
+  padding-right: 1.6rem;
+}
+/* phones: drop the 28em floor that pushed the table past the right screen edge */
+@media (max-width: 640px) {
+  .table-wrap table { min-width: 0; }
+  table th:first-child, table td:first-child { padding-right: 1rem; }
+  .maketitle .mark { font-size: 1.8rem; }
+  .thm { margin-left: 0.6rem; margin-right: 0.6rem; }
+}
+
+/* keyboard focus, ink only */
+a:focus-visible { outline: 1px solid var(--ink); outline-offset: 2px; }
+
+/* print: plain article on white; keep the rules; avoid bad breaks */
+@media print {
+  @page { size: letter; margin: 2.2cm 2cm; }
+  :root { --paper: #fff; }
+  html, body { background: #fff; color: #000; }
+  body { font-size: 11pt; }
+  .runhead { margin-bottom: 1.4rem; }
+  .table-wrap { overflow: visible; }
+  .table-wrap table { min-width: 0; }
+  h1, h2, h3 { break-after: avoid; page-break-after: avoid; }
+  .maketitle, .thm, table, tr, li, .tile { break-inside: avoid; page-break-inside: avoid; }
+  a { color: #000; }
+}
