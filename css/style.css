@@ -481,3 +481,43 @@ svg.chart rect.col { fill: var(--ink); }
 .demo-link { margin: 1rem 0 1.2rem; text-align: left; }
 .demo-link .btn { display: inline-block; border: 1.2px solid var(--ink); padding: 0.35rem 0.8rem; text-decoration: none; font-weight: 700; margin: 0 0.6rem 0.3rem 0; }
 .demo-link span { font-size: 0.88rem; color: var(--ink-dim); font-style: italic; }
+
+/* ---- Apollonian gasket background (static SVG; geometry from the block clock's gasket.js) ---- */
+html { background-color: var(--paper); }
+body { background-color: transparent; position: relative; }
+/* The layer spans the whole document (absolute, not fixed), so it shows behind
+   every screen as the reader scrolls and in full-page captures alike. */
+body::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+  pointer-events: none;
+  /* phones: draw the gasket at least 1100px wide, centered and clipped, so its
+     strokes stay as visible as on desktop */
+  background: url("../img/gasket.svg") center top / max(100%, 1100px) auto repeat-y;
+  opacity: 0.07;
+}
+
+/* demo button in the Timespace section: same wording, set as a small-caps LaTeX
+   framed box (double rule, like a title-page frame) so it reads as the lead link */
+.demo-link .btn {
+  font-family: "LM Roman Caps", "LM Roman", serif;
+  letter-spacing: 0.05em;
+  font-weight: 400;
+  font-size: 1.1rem;
+  padding: 0.5rem 1.1rem;
+  border: 0.6px solid var(--ink);
+  outline: 1.2px solid var(--ink);
+  outline-offset: 2.5px;
+  margin: 0.5rem 1rem 0.6rem 3px;
+}
+.demo-link .btn:hover, .demo-link .btn:focus-visible { background: rgba(17, 17, 16, 0.05); }
+.demo-link { display: flex; flex-wrap: wrap; align-items: center; gap: 0.2rem 0.6rem; }
+.demo-link span { flex: 1 1 14rem; }
+
+/* print: no gasket; plain white article */
+@media print {
+  body::before { display: none; }
+  html, body { background: #fff; }
+}
