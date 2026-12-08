@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'">
+  <meta name="description" content="xela sioul: building with Grok. A team of about 25 Grok agents running a real life and business on self-hosted Bitcoin infrastructure.">
+  <title>xela sioul · Building with Grok · ∀(Χ)</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="page">
+    <!-- running head, like \pagestyle{headings} -->
+    <header class="runhead">
+      <a class="brand" href="#top">The Aegis of Xyogists</a>
+      <nav aria-label="Sections">
+        <a href="#grok">With Grok</a>
+        <a href="#video">Video</a>
+        <a href="#repos">Repos</a>
+        <a href="#current">Current</a>
+        <a href="#upcoming">Upcoming</a>
+        <a href="#writing">Writing</a>
+        <a href="#posts">Posts</a>
+        <a href="#links">Links</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <!-- \maketitle -->
+      <div class="maketitle">
+        <span class="mark" aria-label="The Aegis of Xyogists symbol">∀(Χ)</span>
+        <h1>Building with Grok</h1>
+        <p class="author">xela sioul</p>
+      </div>
+
+      <!-- abstract -->
+      <section class="abstract" aria-label="Introduction">
+        <p>
+          I am a sovereign, self-hosting Bitcoiner. I run my own Bitcoin and Monero nodes, solo-mine through ckpool, and self-host my network and identity stack (Headscale, Caddy, Authentik, ntfy, BTCPay). Around that I run <strong>The Aegis of Xyogists</strong>, symbol <span class="tt">∀(Χ)</span>, a team of about <strong>25 Grok agents</strong> that coordinate a real life and a real business, with me as the human in the loop. This page is a pointer for reviewers: what I build with Grok, and where to read more.
+        </p>
+      </section>
+
+      <section id="grok">
+        <h2>What I build with Grok</h2>
+        <div class="grid">
+          <a class="tile" href="https://github.com/xyogism/aegis-playbook">
+            <h3>aegis-playbook</h3>
+            <p>The operating manual for the agent team: lanes and routing, how agents call each other, human-in-the-loop approval rules, the phone-ping and timekeeping conventions, and the Xyogism pronoun convention.</p>
+          </a>
+          <a class="tile" href="https://github.com/xyogism/grok-export-to-markdown">
+            <h3>grok-export-to-markdown</h3>
+            <p>A CLI that turns a Grok data export into one markdown file per conversation plus an index, so agents can use my Grok history as memory and search it.</p>
+          </a>
+          <a class="tile" href="https://github.com/xyogism/agent-ping">
+            <h3>agent-ping</h3>
+            <p>One command that lets an agent tap me on the shoulder through self-hosted ntfy, with a written convention for when agents should interrupt a human.</p>
+          </a>
+          <a class="tile" href="https://github.com/xyogism/timespace-units">
+            <h3>timespace-units</h3>
+            <p>Say durations in Bitcoin blocks first, regular units second: “about 36 blocks (6 hours)”. Python and JavaScript, with tests.</p>
+          </a>
+        </div>
+
+        <aside class="thm" aria-label="Definition">
+          <p><span class="thm-head">Definition 1 (Human in the loop).</span> An agent team in which the human is the only approver. Agents prepare, review and recommend; an agent’s say-so is never approval. Before anything that needs the human, an agent pings the human’s phone.</p>
+        </aside>
+      </section>
+
+      <section id="video">
+        <h2>The post-quantum Bitcoin video</h2>
+        <p>
+          <a href="https://x.com/xyogism/status/2129424679282610327">Post-quantum Bitcoin (video)</a>: “the post-quantum Bitcoin experience”, a video of about five minutes, posted on X.
+        </p>
+      </section>
+
+      <section id="repos">
+        <h2>Other repos</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>repo</th><th>what it is</th></tr></thead>
+            <tbody>
+              <tr><td><a href="https://github.com/xyogism/sovereign-stack">sovereign-stack</a></td><td>Sanitized reference for a self-hosted VPS stack: Headscale with MagicDNS, Caddy, Authentik SSO, ntfy, BTCPay and filebrowser.</td></tr>
+              <tr><td><a href="https://github.com/xyogism/solo-mining-stack">solo-mining-stack</a></td><td>Solo-mine Bitcoin through your own node: bitcoind, ckpool and a miner, LAN-only stratum, with security notes.</td></tr>
+              <tr><td><a href="https://github.com/xyogism/aegis-status">aegis-status</a></td><td>A read-only, standard-library-only status dashboard for a node or server: CPU, disks, Docker, Bitcoin and Monero nodes, open ports.</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="current">
+        <h2>Current projects</h2>
+        <ul>
+          <li><strong>Sat Market / Timespace.</strong> Bitcoin-denominated personal finance and books. Everything is measured in sats and in block time. The code is private; I am happy to demo it.</li>
+          <li><strong>Agent co-signer, 2-of-2 Bitcoin multisig.</strong> One key held by the human, one held by an agent, so money moves only when both agree. Design only; no keys are published.</li>
+          <li><strong>The Aegis of Xyogists <span class="tt">∀(Χ)</span>.</strong> The team of about 25 Grok agents described above.</li>
+        </ul>
+      </section>
+
+      <section id="upcoming">
+        <h2>Upcoming</h2>
+        <ul>
+          <li>A new Decretum book.</li>
+          <li>An investor portal with live sovereign-stack demos.</li>
+          <li>XYOGA, a yoga studio.</li>
+          <li>An agent attention / token / energy log: measuring what the agent team costs and where its attention goes.</li>
+        </ul>
+      </section>
+
+      <section id="writing">
+        <h2>Writing</h2>
+        <p>
+          I am the author of <em>Decretum of Xyogism&nbsp;I</em> (written 2016) and <em>Decretum of Xyogism&nbsp;II</em> (written 2017), the founding texts of Xyogism, previously published in print. A new Decretum is in progress.
+        </p>
+        <ul>
+          <li><a href="https://github.com/xyogism/decretum-of-xyogism">Read both Decreta (PDF)</a>, the canonical place to read them.</li>
+        </ul>
+      </section>
+
+      <section id="posts">
+        <h2>Selected posts on X</h2>
+        <ul>
+          <li><a href="https://x.com/xyogism/status/2129424679282610327">Post-quantum Bitcoin (video)</a>: “the post-quantum Bitcoin experience”.</li>
+          <li><a href="https://x.com/xyogism/status/2124621209769758854">Do you understand Bitcoin?</a>: a short video on accumulating.</li>
+          <li><a href="https://x.com/xyogism/status/2124444001637925054">The CIA application story</a>: a long, absurdist comedic story with a video.</li>
+          <li><a href="https://x.com/xyogism/status/2033273527718007183">curiosity killed the cat?</a>: an article, a parable connecting proof-of-work, money, and running a node.</li>
+          <li><a href="https://x.com/xyogism/status/2057916242040930429">John 8:1-59, The Holy Bible (BTC version)</a>: an article, a Bitcoin-themed parody retelling of a Gospel chapter.</li>
+        </ul>
+      </section>
+
+      <section id="links">
+        <h2>Links</h2>
+        <ul>
+          <li>X: <a href="https://x.com/xyogism">@xyogism</a></li>
+          <li>GitHub: <a href="https://github.com/xyogism">github.com/xyogism</a></li>
+        </ul>
+      </section>
+
+      <section id="early-access">
+        <h2>What I’d do with early access</h2>
+        <p>
+          I would put it to work on the agent team I already run. First, the Aegis playbook and its conventions (pinging, lanes, approvals) would be refined with stronger models so that about 25 agents coordinate more of a real business with fewer interruptions. Second, I would use it to build Sat Market / Timespace further, a Bitcoin-denominated personal finance app, and to work out the design of the agent co-signer 2-of-2 multisig, where one key is held by the human and one by an agent. Third, I would use it on the infrastructure I self-host (sovereign-stack, solo-mining-stack, aegis-status), and on turning my own Grok history into searchable agent memory with grok-export-to-markdown.
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <p>∀(Χ) · The Aegis of Xyogists · Set in Latin Modern, self-hosted. No trackers.</p>
+    </footer>
+  </div>
+  <!-- Any scripts must be external files (CSP blocks inline scripts). None are needed yet. -->
+</body>
+</html>
