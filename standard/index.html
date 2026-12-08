@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'">
+  <meta name="description" content="Living on a Bitcoin standard: a static demo with example data, showing one invented household's books in dollars and in sats over about 315,000 blocks (6 years).">
+  <title>Living on a Bitcoin standard · demo · ∀(Χ)</title>
+  <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+  <div class="page">
+    <header class="runhead">
+      <a class="brand" href="../index.html">The Aegis of Xyogists</a>
+      <nav aria-label="Sections">
+        <a href="../index.html#timespace">Timespace</a>
+        <a href="#history">History</a>
+        <a href="#twodim">Two dimensions</a>
+        <a href="#where">Where it sits</a>
+        <a href="#purchase">A big purchase</a>
+      </nav>
+    </header>
+
+    <main id="top">
+      <div class="maketitle">
+        <span class="mark" aria-label="The Aegis of Xyogists symbol">∀(Χ)</span>
+        <h1>Living on a Bitcoin standard</h1>
+        <p class="author">a Timespace demo · example data</p>
+      </div>
+
+      <p class="example-note"><strong>Example data.</strong> Every number on this page is invented for illustration. It is not xela sioul’s data, not anyone’s real accounts, and not a forecast. The Bitcoin prices are a made-up path that rises and dips, chosen to show how the views behave.</p>
+
+      <section class="abstract" aria-label="Introduction">
+        <p>
+          Sat Market used to carry a demo called “Living on a Bitcoin standard”. This page brings it back as a static picture. It asks one question about an invented household: <em>what does a financial life look like when it is measured in sats and in blocks, while the bills are still paid in dollars?</em> It is a personal-finance visualization. It is not investment advice and it makes no promise about returns.
+        </p>
+      </section>
+
+      <section id="setup">
+        <h2>The example household</h2>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>input</th><th>example value</th></tr></thead>
+            <tbody>
+              <tr><td>Income</td><td>$5,000 a month</td></tr>
+              <tr><td>Living costs</td><td>$4,000 a month, paid in dollars</td></tr>
+              <tr><td>Surplus converted to bitcoin</td><td>$1,000 a month, converted at that quarter’s example price</td></tr>
+              <tr><td>Cash buffer</td><td>$8,000, about two months of living costs, kept in dollars</td></tr>
+              <tr><td>Span</td><td>24 quarters, about 315,000 blocks (6 years)</td></tr>
+              <tr><td>Comparison</td><td>The same household keeping its surplus in dollars instead (“dollars-only”)</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="history">
+        <h2>History: the same savings, two rulers</h2>
+        <p>
+          The solid line is the example household on a Bitcoin standard: the cash buffer plus its bitcoin, valued in dollars at that quarter’s example price. The dashed line is the same household keeping everything in dollars. The Bitcoin-standard line moves with the price, up and down, while the dollars-only line climbs in a straight line.
+        </p>
+        <figure>
+          <svg class="chart" viewBox="0 0 680 360" role="img" aria-labelledby="c1t c1d" xmlns="http://www.w3.org/2000/svg">
+<title id="c1t">Example household net worth over 24 quarters, in dollars</title>
+<desc id="c1d">Two lines: the Bitcoin-standard household and the dollars-only household. The Bitcoin-standard line rises with swings; the dollars-only line rises in a straight line.</desc>
+<line x1="70" y1="310.0" x2="660" y2="310.0" class="g"/><text x="62" y="314.0" class="ax" text-anchor="end">$0k</text><line x1="70" y1="252.0" x2="660" y2="252.0" class="g"/><text x="62" y="256.0" class="ax" text-anchor="end">$20k</text><line x1="70" y1="194.0" x2="660" y2="194.0" class="g"/><text x="62" y="198.0" class="ax" text-anchor="end">$40k</text><line x1="70" y1="136.0" x2="660" y2="136.0" class="g"/><text x="62" y="140.0" class="ax" text-anchor="end">$60k</text><line x1="70" y1="78.0" x2="660" y2="78.0" class="g"/><text x="62" y="82.0" class="ax" text-anchor="end">$80k</text><line x1="70" y1="20.0" x2="660" y2="20.0" class="g"/><text x="62" y="24.0" class="ax" text-anchor="end">$100k</text><text x="70.0" y="332" class="ax" text-anchor="middle">Q1</text><text x="172.6" y="332" class="ax" text-anchor="middle">Q5</text><text x="275.2" y="332" class="ax" text-anchor="middle">Q9</text><text x="377.8" y="332" class="ax" text-anchor="middle">Q13</text><text x="480.4" y="332" class="ax" text-anchor="middle">Q17</text><text x="583.0" y="332" class="ax" text-anchor="middle">Q21</text>
+<line x1="70" y1="20" x2="70" y2="310" class="axis"/><line x1="70" y1="310" x2="660" y2="310" class="axis"/>
+<polyline points="70.0,278.1 95.7,269.4 121.3,260.7 147.0,252.0 172.6,243.3 198.3,234.6 223.9,225.9 249.6,217.2 275.2,208.5 300.9,199.8 326.5,191.1 352.2,182.4 377.8,173.7 403.5,165.0 429.1,156.3 454.8,147.6 480.4,138.9 506.1,130.2 531.7,121.5 557.4,112.8 583.0,104.1 608.7,95.4 634.3,86.7 660.0,78.0" class="ln dol"/>
+<polyline points="70.0,278.1 95.7,264.2 121.3,247.0 147.0,245.5 172.6,250.6 198.3,232.8 223.9,202.6 249.6,165.8 275.2,174.4 300.9,132.9 326.5,89.4 352.2,106.7 377.8,119.8 403.5,76.6 429.1,25.8 454.8,54.4 480.4,-12.4 506.1,12.1 531.7,-51.5 557.4,-32.0 583.0,-84.2 608.7,-63.2 634.3,-117.5 660.0,-95.1" class="ln btc"/>
+<text x="340" y="354" class="ax" text-anchor="middle">quarter (about 13,000 blocks each)</text>
+</svg>
+          <figcaption><span class="key btc"></span> Bitcoin standard: cash buffer plus bitcoin, in dollars &nbsp;&nbsp; <span class="key dol"></span> Dollars-only: all savings in dollars</figcaption>
+        </figure>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>end of</th><th>example BTC price</th><th>bitcoin held</th><th>Bitcoin-standard total</th><th>dollars-only total</th></tr></thead>
+            <tbody>
+<tr><td>Year 1</td><td>$36,000</td><td>0.395 BTC</td><td>$22,230</td><td>$20,000</td></tr>
+<tr><td>Year 2</td><td>$56,000</td><td>0.745 BTC</td><td>$49,735</td><td>$32,000</td></tr>
+<tr><td>Year 3</td><td>$66,000</td><td>0.941 BTC</td><td>$70,111</td><td>$44,000</td></tr>
+<tr><td>Year 4</td><td>$72,000</td><td>1.113 BTC</td><td>$88,139</td><td>$56,000</td></tr>
+<tr><td>Year 5</td><td>$88,000</td><td>1.249 BTC</td><td>$117,931</td><td>$68,000</td></tr>
+<tr><td>Year 6</td><td>$96,000</td><td>1.372 BTC</td><td>$139,704</td><td>$80,000</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note-line">On this invented path the Bitcoin-standard total ends higher than the dollars-only total. That is a property of the made-up price path, not a result anyone should expect. A path that fell would put the Bitcoin-standard line below it.</p>
+      </section>
+
+      <section id="twodim">
+        <h2>Two-dimensional accounting</h2>
+        <p>
+          Traditional accounting is one-dimensional: a dollar is a dollar. On a Bitcoin standard there is a second dimension, because purchasing power moves with the Bitcoin price. The chart below shows the example household’s <em>sats stacked</em> (solid) against the <em>example price</em> (dotted). The sats climb steadily, because the household keeps converting the same surplus. The dollar value of those sats swings with the price.
+        </p>
+        <figure>
+          <svg class="chart" viewBox="0 0 720 360" role="img" aria-labelledby="c2t c2d" xmlns="http://www.w3.org/2000/svg">
+<title id="c2t">Example household sats stacked, against the example Bitcoin price</title>
+<desc id="c2d">Sats held rise steadily while the example price swings up and down.</desc>
+<line x1="70" y1="310.0" x2="660" y2="310.0" class="g"/><text x="62" y="314.0" class="ax" text-anchor="end">0M</text><line x1="70" y1="237.5" x2="660" y2="237.5" class="g"/><text x="62" y="241.5" class="ax" text-anchor="end">40M</text><line x1="70" y1="165.0" x2="660" y2="165.0" class="g"/><text x="62" y="169.0" class="ax" text-anchor="end">80M</text><line x1="70" y1="92.5" x2="660" y2="92.5" class="g"/><text x="62" y="96.5" class="ax" text-anchor="end">120M</text><line x1="70" y1="20.0" x2="660" y2="20.0" class="g"/><text x="62" y="24.0" class="ax" text-anchor="end">160M</text><text x="70.0" y="332" class="ax" text-anchor="middle">Q1</text><text x="172.6" y="332" class="ax" text-anchor="middle">Q5</text><text x="275.2" y="332" class="ax" text-anchor="middle">Q9</text><text x="377.8" y="332" class="ax" text-anchor="middle">Q13</text><text x="480.4" y="332" class="ax" text-anchor="middle">Q17</text><text x="583.0" y="332" class="ax" text-anchor="middle">Q21</text><text x="668" y="314.0" class="ax">$0k</text><text x="668" y="241.5" class="ax">$30k</text><text x="668" y="169.0" class="ax">$60k</text><text x="668" y="96.5" class="ax">$90k</text><text x="668" y="24.0" class="ax">$120k</text>
+<line x1="70" y1="20" x2="70" y2="310" class="axis"/><line x1="70" y1="310" x2="660" y2="310" class="axis"/>
+<polyline points="70.0,261.7 95.7,232.7 121.3,203.7 147.0,223.0 172.6,252.0 198.3,237.5 223.9,208.5 249.6,174.7 275.2,194.0 300.9,160.2 326.5,126.3 352.2,150.5 377.8,169.8 403.5,140.8 429.1,107.0 454.8,136.0 480.4,92.5 506.1,116.7 531.7,78.0 557.4,97.3 583.0,68.3 608.7,87.7 634.3,58.7 660.0,78.0" class="ln price"/>
+<polyline points="70.0,282.8 95.7,265.8 121.3,253.5 147.0,238.4 172.6,215.7 198.3,197.6 223.9,184.6 249.6,174.9 275.2,163.6 300.9,154.8 326.5,147.7 352.2,139.4 377.8,130.1 403.5,122.3 429.1,115.8 454.8,108.3 480.4,102.2 506.1,95.4 531.7,89.8 557.4,83.6 583.0,78.1 608.7,72.2 634.3,67.0 660.0,61.3" class="ln btc"/>
+<text x="340" y="354" class="ax" text-anchor="middle">quarter</text>
+</svg>
+          <figcaption><span class="key btc"></span> Sats held, left axis &nbsp;&nbsp; <span class="key price"></span> Example Bitcoin price, right axis</figcaption>
+        </figure>
+        <h3 class="sub">What a month of living costs, in sats</h3>
+        <p>
+          The same $4,000 of monthly living costs is a different number of sats in each quarter. When the example price is low, a month of living costs many sats; when it is high, it costs few. Seeing both dimensions side by side is what helps a person judge the timing of a big purchase.
+        </p>
+        <figure>
+          <svg class="chart" viewBox="0 0 680 360" role="img" aria-labelledby="c3t c3d" xmlns="http://www.w3.org/2000/svg">
+<title id="c3t">Example monthly living costs of $4,000, priced in sats, by quarter</title>
+<desc id="c3d">Bars fall as the example Bitcoin price rises and rise when it falls.</desc>
+<line x1="70" y1="310.0" x2="660" y2="310.0" class="g"/><text x="62" y="314.0" class="ax" text-anchor="end">0M</text><line x1="70" y1="252.0" x2="660" y2="252.0" class="g"/><text x="62" y="256.0" class="ax" text-anchor="end">5M</text><line x1="70" y1="194.0" x2="660" y2="194.0" class="g"/><text x="62" y="198.0" class="ax" text-anchor="end">10M</text><line x1="70" y1="136.0" x2="660" y2="136.0" class="g"/><text x="62" y="140.0" class="ax" text-anchor="end">15M</text><line x1="70" y1="78.0" x2="660" y2="78.0" class="g"/><text x="62" y="82.0" class="ax" text-anchor="end">20M</text><line x1="70" y1="20.0" x2="660" y2="20.0" class="g"/><text x="62" y="24.0" class="ax" text-anchor="end">25M</text><text x="70.0" y="332" class="ax" text-anchor="middle">Q1</text><text x="172.6" y="332" class="ax" text-anchor="middle">Q5</text><text x="275.2" y="332" class="ax" text-anchor="middle">Q9</text><text x="377.8" y="332" class="ax" text-anchor="middle">Q13</text><text x="480.4" y="332" class="ax" text-anchor="middle">Q17</text><text x="583.0" y="332" class="ax" text-anchor="middle">Q21</text><rect x="61.4" y="78.0" width="17.2" height="232.0" class="col"/><rect x="87.0" y="165.0" width="17.2" height="145.0" class="col"/><rect x="112.7" y="204.5" width="17.2" height="105.5" class="col"/><rect x="138.4" y="181.1" width="17.2" height="128.9" class="col"/><rect x="164.0" y="116.7" width="17.2" height="193.3" class="col"/><rect x="189.7" y="155.3" width="17.2" height="154.7" class="col"/><rect x="215.3" y="199.5" width="17.2" height="110.5" class="col"/><rect x="241.0" y="227.1" width="17.2" height="82.9" class="col"/><rect x="266.6" y="213.3" width="17.2" height="96.7" class="col"/><rect x="292.3" y="235.2" width="17.2" height="74.8" class="col"/><rect x="317.9" y="248.9" width="17.2" height="61.1" class="col"/><rect x="343.6" y="239.7" width="17.2" height="70.3" class="col"/><rect x="369.2" y="230.0" width="17.2" height="80.0" class="col"/><rect x="394.9" y="243.7" width="17.2" height="66.3" class="col"/><rect x="420.5" y="254.8" width="17.2" height="55.2" class="col"/><rect x="446.2" y="245.6" width="17.2" height="64.4" class="col"/><rect x="471.8" y="258.4" width="17.2" height="51.6" class="col"/><rect x="497.5" y="252.0" width="17.2" height="58.0" class="col"/><rect x="523.1" y="261.7" width="17.2" height="48.3" class="col"/><rect x="548.8" y="257.3" width="17.2" height="52.7" class="col"/><rect x="574.4" y="263.6" width="17.2" height="46.4" class="col"/><rect x="600.1" y="259.6" width="17.2" height="50.4" class="col"/><rect x="625.7" y="265.4" width="17.2" height="44.6" class="col"/><rect x="651.4" y="261.7" width="17.2" height="48.3" class="col"/>
+<line x1="70" y1="20" x2="70" y2="310" class="axis"/><line x1="70" y1="310" x2="660" y2="310" class="axis"/>
+<text x="340" y="354" class="ax" text-anchor="middle">quarter</text>
+</svg>
+          <figcaption>Monthly living costs of $4,000, priced in sats, by quarter</figcaption>
+        </figure>
+      </section>
+
+      <section id="where">
+        <h2>Where the example wealth sits</h2>
+        <p>At the end of the six years the example household’s wealth sits in two places: a cash buffer in dollars, and bitcoin held in self-custody.</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>place</th><th>example amount</th><th>in dollars</th><th>share</th></tr></thead>
+            <tbody>
+              <tr><td>Cash buffer (dollars)</td><td>$8,000</td><td>$8,000</td><td>6%</td></tr>
+              <tr><td>Bitcoin, self-custody</td><td>1.372 BTC · 137,192,180 sats</td><td>$131,704</td><td>94%</td></tr>
+              <tr><td>Total</td><td></td><td>$139,704</td><td>100%</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section id="purchase">
+        <h2>A big purchase, priced in sats</h2>
+        <p>
+          Suppose the example household wants to make a $20,000 purchase and pay for it from its bitcoin. The dollar price of the purchase stays the same, but the number of sats it costs depends on the Bitcoin price. The table uses the invented prices at the end of each year.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>end of</th><th>example BTC price</th><th>sats needed for $20,000</th></tr></thead>
+            <tbody>
+              <tr><td>Year 1</td><td>$36,000</td><td>55,555,556 sats</td></tr>
+              <tr><td>Year 2</td><td>$56,000</td><td>35,714,286 sats</td></tr>
+              <tr><td>Year 3</td><td>$66,000</td><td>30,303,030 sats</td></tr>
+              <tr><td>Year 4</td><td>$72,000</td><td>27,777,778 sats</td></tr>
+              <tr><td>Year 5</td><td>$88,000</td><td>22,727,273 sats</td></tr>
+              <tr><td>Year 6</td><td>$96,000</td><td>20,833,333 sats</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note-line">This shows the arithmetic of pricing a purchase in sats. It does not say when to buy, sell or wait.</p>
+      </section>
+
+      <section id="about">
+        <h2>About this demo</h2>
+        <ul>
+          <li>It is static: plain HTML, CSS and inline SVG. There is no JavaScript, no sign-in, no tracker and no outside request.</li>
+          <li>Time is given in Bitcoin blocks first (about 10 minutes each), then in the regular unit.</li>
+          <li>The Timespace and Sat Market code is private. This page only illustrates the idea; I am happy to demo the real app.</li>
+          <li><a href="../index.html#timespace">Back to Timespace</a></li>
+        </ul>
+      </section>
+    </main>
+
+    <footer>
+      <p>∀(Χ) · The Aegis of Xyogists · Set in Latin Modern, self-hosted. No trackers.</p>
+    </footer>
+  </div>
+</body>
+</html>

@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; font-src 'self'; object-src 'none'; base-uri 'self'">
-  <meta name="description" content="xela sioul: building with Grok. A team of about 25 Grok agents running a real life and business on self-hosted Bitcoin infrastructure.">
+  <meta name="description" content="xela sioul: building with Grok. A team of about 25 Grok agents running a real life and business on self-hosted Bitcoin infrastructure, plus Timespace, a Bitcoin-standard finance app.">
   <title>xela sioul · Building with Grok · ∀(Χ)</title>
   <link rel="stylesheet" href="css/style.css">
 </head>
@@ -15,6 +15,11 @@
       <a class="brand" href="#top">The Aegis of Xyogists</a>
       <nav aria-label="Sections">
         <a href="#grok">With Grok</a>
+        <a href="#timespace">Timespace</a>
+        <a href="#satsanctification">Satsanctification</a>
+        <a href="#business">Business</a>
+        <a href="#stack">Stack</a>
+        <a href="#roadmap">Roadmap</a>
         <a href="#video">Video</a>
         <a href="#repos">Repos</a>
         <a href="#current">Current</a>
@@ -66,6 +71,196 @@
         </aside>
       </section>
 
+      <!-- ============ NEW: Timespace (headline) ============ -->
+      <section id="timespace" class="headline">
+        <h2>Timespace: living on a Bitcoin standard inside the fiat world</h2>
+        <p class="deck">
+          Timespace is the application I am building to bridge traditional finance and a Bitcoin standard. It pulls a whole financial life into one place, from bank accounts and cards to exchanges and wallets, and re-denominates all of it in sats and in blocks, so that I can run my books, budget and plan in Bitcoin terms while I still live, and get paid and pay bills, in dollars.
+        </p>
+
+        <div class="stats" aria-label="Timespace at a glance">
+          <div class="stat"><b>sats</b><span>the unit of account, for every balance, price and plan</span></div>
+          <div class="stat"><b>blocks</b><span>the clock: durations and deadlines in Bitcoin blocks, about 10 minutes each</span></div>
+          <div class="stat"><b>fiat ⇄ sats</b><span>the bridge: bank and card feeds in, Bitcoin-standard books out</span></div>
+          <div class="stat"><b>self-hosted</b><span>runs on my own hardware, beside my own node</span></div>
+        </div>
+
+        <p>
+          Most people who want to hold a Bitcoin standard run into the same wall: the world around them keeps score in dollars. Their bank, their card, their exchange and their wallet each show a different number in a different unit, and no tool tells them what any of it is worth in the thing they actually want to accumulate. Timespace is my answer. It does not ask anyone to leave the fiat world. It sits on top of it and translates.
+        </p>
+        <p>
+          Sat Market started as an app that prices stocks and everyday goods in satoshis. It has since split in two. <strong>Sat Market</strong> is being rebuilt as a public education site about <em>why</em> to live on a Bitcoin standard, with no sign-in and nothing stored about visitors. <strong>Timespace</strong> is the private, self-hosted personal-finance app. Sat Market asks how rich the average person would be on a Bitcoin standard; Timespace asks how rich <em>you</em> would be, and how to get there, with your own data.
+        </p>
+
+        <p class="demo-link"><a class="btn" href="standard/index.html">See the demo: Living on a Bitcoin standard →</a> <span>A static picture of one invented household’s books, in dollars and in sats, over about 315,000 blocks (6 years). Example data only.</span></p>
+
+        <h3 class="sub">What it does</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>capability</th><th>what it means in practice</th></tr></thead>
+            <tbody>
+              <tr><td>One ledger, valued in sats</td><td>Banks, cards, exchanges and on-chain wallets are unified in one ledger and valued in satoshis by default. One sats / BTC / USD switch works across the whole app and stays set as I move from page to page.<span class="st">in development</span></td></tr>
+              <tr><td>On-chain truth from my own node</td><td>The app reads on-chain activity through my own Bitcoin node and indexer and my own block explorer, so no lookup leaks to a public service. When the on-chain record and a third-party tool disagree, the on-chain record wins.<span class="st">in development</span></td></tr>
+              <tr><td>Clean imports</td><td>CSV exports, API pulls from exchanges, parsed statements and paper mail scanned on my own server all come in. Exports and API pulls from the same exchange merge without duplicate rows, and transfers between my own accounts are matched, so moving money is never counted as income or spending.<span class="st">in development</span></td></tr>
+              <tr><td>Categorisation with a review deck</td><td>Each transaction gets a category. Anything uncertain comes to me one at a time in a review deck, to approve, fix or turn into a rule. Approved rules apply automatically, so the deck shrinks over time.<span class="st">in development</span></td></tr>
+              <tr><td>Keep time in blocks</td><td>The ledger runs on the same clock as the money. Durations are measured in Bitcoin blocks, about 10 minutes each, and deadlines can be given as block heights; a day is about 144 blocks, a week about 1,008.<span class="st">in development</span></td></tr>
+              <tr><td>Two-dimensional accounting</td><td>Traditional accounting is one-dimensional: a dollar is a dollar. On a Bitcoin standard purchasing power also moves with the Bitcoin price, which adds a second dimension. Timespace shows both, so big purchases can be timed across several horizons.<span class="st">in development</span></td></tr>
+              <tr><td>Plan on a Bitcoin standard</td><td>A Bitcoin-standard calculator with a cash buffer models living expenses paid from first-in, first-out Bitcoin sales. Wealth-location maps show where wealth sits.<span class="st">in development</span></td></tr>
+              <tr><td>Documents</td><td>Uploaded statements and other documents can be matched to the deposits they explain.<span class="st">in development</span></td></tr>
+              <tr><td>Approved wallets and recurring costs</td><td>A list of approved wallets, where a wallet can later be retired with a reason, such as “ownership changed” or “lost access”; and recurring costs, detected and tracked.<span class="st">in progress</span></td></tr>
+              <tr><td>Agents can read it</td><td>A built-in connector lets my agents read the books and propose changes, only within scopes I grant. Exactly one agent may write to the live ledger, always after a fresh backup, a dry run and a logged undo. Agents never move, spend or send money.<span class="st">in development</span></td></tr>
+              <tr><td>Protect the data</td><td>Passkey sign-in, sensitive fields encrypted individually, searchable without being decrypted, and an append-only audit trail. Encryption-key rotation uses a dual-key design rehearsed on a throwaway copy first.<span class="st">key rotation in progress</span></td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <p>
+          Timespace is also where the studio side of my business gets its numbers. Retaining Physicality Contracts (RPCs), the retainers I describe below, need a clean, auditable, sats-denominated record of every contract, payment and transfer, so that clients, teachers and the network can check what happened without taking anyone’s word for it. Modelling RPCs directly in the ledger, with retainer intake, accrual per frame, and multisig settlement all in sats, is the next step.
+        </p>
+        <p>
+          <em>“It’s not about optimization, it’s about observation.”</em> Timespace is not there to tell me what to do with my money. It is there to show me, in sats and blocks, what is actually happening, so the decisions are mine.
+        </p>
+        <h3 class="sub">How it is built</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>part</th><th>what it is</th></tr></thead>
+            <tbody>
+              <tr><td>Web app</td><td>A TypeScript web application, self-hosted on my own home server beside my own Bitcoin node.</td></tr>
+              <tr><td>Database</td><td>A PostgreSQL database with a time-series extension, in containers, with versioned schema migrations.</td></tr>
+              <tr><td>Background worker</td><td>A separate service that pulls price data and runs backfills.</td></tr>
+              <tr><td>Sign-in and agents</td><td>Passkeys for me; a built-in connector for agents, scoped by what I grant.</td></tr>
+              <tr><td>Quality</td><td>An automated test suite, type-checking and linting.</td></tr>
+              <tr><td>Agent lanes</td><td>One agent owns the site and coordinates; one keeps the meaning of the books and specifies changes without applying them; one is the only writer of financial data; one reviews risky changes independently.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="note-line">
+          The Timespace and Sat Market code is private, so this section describes it rather than linking it. I am happy to demo it. No account data appears anywhere on this page.
+        </p>
+      </section>
+
+      <!-- SATSANCT-DRAFT -->
+      <section id="satsanctification" class="draft-section">
+        <h2>Satsanctification</h2>
+        <blockquote class="defn">
+          <p><span class="thm-head">Definition (xela sioul).</span> Satsanctification is the idea of formalizing relationships of value and trust using the trustless properties of the Bitcoin Network. Satsanctification leverages the low time preference features of Bitcoin as a store of value, and its multi-signature properties to create rule-governed and predictable contracts in all domains, without having a third-party authority. Thus all agreements henceforth can truly be peer-to-peer, and supported by proof-of-work, in a permanent, immutable fashion.</p>
+        </blockquote>
+        <p>
+          It belongs to what I call my theological network infrastructure, and it carries the identity of The Aegis of Xyogists, <span class="tt">∀(Χ)</span>. In my business it is the third of three contract structures that sit beside each other:
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>structure</th><th>how the retainer is settled</th><th>status</th></tr></thead>
+            <tbody>
+              <tr><td>Traditional</td><td>A fixed retainer, paid in one unit.</td><td></td></tr>
+              <tr><td>Polynotional</td><td>The retainer is split across more than one unit of account, such as dollars and bitcoin.</td><td>in design</td></tr>
+              <tr><td>Satsanctified</td><td>In this design, part of each payment is committed to a multisig that both parties must sign.</td><td>in design</td></tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="sub">How it works</h3>
+        <ul>
+          <li><strong>Frames.</strong> A commitment runs for a frame of time, counted in blocks first: from about 2,016 blocks (2 weeks), one difficulty-adjustment period, up to about 210,000 blocks (4 years), one halving epoch.</li>
+          <li><strong>A shared 2-of-2.</strong> In the design, the committed sats sit in a two-key multisig: one key is held by the client and one by the server (the teacher or the network). Neither party can move them alone; any release needs both signatures, which keeps the arrangement peer-to-peer. Nothing here involves a third party taking custody of anyone’s funds.</li>
+          <li><strong>Proposal, Trust, Verify.</strong> Each contract passes through three stages. The <em>proposal</em> lays out the options; the <em>trust</em> stage records what the client actually chooses and the good-faith commitment; the <em>verify</em> stage records the real transfer, with its transaction and block height, so anyone can check it on-chain.</li>
+          <li><strong>Pricing in sats.</strong> The fiat price is converted to sats at the public spot price on the day it is agreed, so the commitment is a fixed number of sats rather than a promise about dollars.</li>
+          <li><strong>Sanctified sats are their own class in the books.</strong> In Timespace they are tracked separately from operating money, never commingled, and checked against the chain.</li>
+          <li><strong>Rollover.</strong> A pool can carry forward across multi-frame commitments, and the whole structure has been simulated over four years of hypothetical price paths to see whether it stays sustainable if Bitcoin trades sideways or near its cost of production.</li>
+        </ul>
+
+        <h3 class="sub">What it is not</h3>
+        <p>
+          It is a design for agreements between people, not a financial product, and nothing here is advice. It is a way to make the value and trust between two parties visible on a public ledger, with the rules written into the agreement and enforced by Bitcoin multisig, not by a third party. The open problem I am still working on is recovery if one of the two keys is lost, which has to be solved without bringing in a third party.
+        </p>
+      </section>
+      <!-- /SATSANCT-DRAFT -->
+
+      <section id="business">
+        <h2>The business model</h2>
+        <p>
+          I am building a Bitcoin-standard business around a practice I teach, with the software and the agent team as the engine underneath. The idea is simple: services are paid in bitcoin, what comes in is held in sats, and the same infrastructure that runs my practice can be offered to other teachers.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>stream</th><th>how it works</th><th>status</th></tr></thead>
+            <tbody>
+              <tr><td>XYOGA, the practice</td><td>Vinyasa offered as a spiritual practice rather than fitness, with donation-based classes and an optional membership that renews each lunar cycle, about 4,176 blocks (29 days). Prices are set at the new moon and the full moon, not on a fixed calendar.</td><td>planned studio</td></tr>
+              <tr><td>RPC retainers</td><td>A client pays a retainer for a frame of time, from about 2,016 blocks (2 weeks) up to about 210,000 blocks (4 years). A discount for longer commitments is being designed so that a longer commitment does not cost more per session, and does not cost less in total. Prices are set in dollars, converted to sats on the repricing date, and anchored to public network data such as the cost of mining a coin.</td><td>in build</td></tr>
+              <tr><td>Teacher agreements</td><td>Each teacher is their own sovereign business. Their pay follows one simple function per class: the studio keeps a negotiated share of donations, and the teacher keeps the rest, plus or minus a base amount. Terms are renegotiated after each frame, so everyone has skin in the game.</td><td>in design</td></tr>
+              <tr><td>The network layer</td><td>Every session involves three parties: the <em>client</em>, the <em>server</em> (the teacher) and the <em>host</em> (the physical space). The Aegis of Xyogists is the steward layer that holds a separate agreement with each and supplies the software, pricing and settlement rails. A small, negotiable use fee on money transacted in the space helps carry that shared infrastructure.</td><td>in design</td></tr>
+              <tr><td>Software for other teachers</td><td>The peer-to-peer version, one teacher and one client, is the simple demo, and the model for teachers outside my own studio who want the contracts, pricing and Timespace books. The long-term goal is to run the whole network this way.</td><td>planned</td></tr>
+              <tr><td>Sat Market and Timespace</td><td>Sat Market, the public education site, is meant to stay free as the front door to the Bitcoin-standard view. Timespace could later be offered as a subscription priced in both sats and dollars, perhaps with a household add-on for partners who share costs, and early access by invite. These are ideas, not decided; no price is set.</td><td>ideas, not decided</td></tr>
+              <tr><td>Services and attention</td><td>Writing, videos and posts bring people to the work. My agent team is also built to take on well-scoped technical jobs for others, with me approving each one. An agent-run local resale operation provides some day-to-day cash flow.</td><td>running</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3 class="sub">How money is treated</h3>
+        <ul>
+          <li><strong>Sats first.</strong> Incoming money is converted to bitcoin and held in a wallet connected to my own node. Only a buffer of a few months of dollar expenses stays in dollars; the rest is held in sats. The treasury is judged in Bitcoin terms as well as in dollars.</li>
+          <li><strong>Settlement without middlemen.</strong> Retainers are paid through my own BTCPay Server, and contracts are generated from LaTeX templates and signed through a self-hosted signing service, moving toward signing with keys. No card processor or large platform sits in the middle.</li>
+          <li><strong>An internal unit.</strong> A unit of account called satya is valued at the BTC-USD spot price, and I am proposing that committed practice be rewarded in satya credits that can be used inside the community. It is an internal accounting unit, not a tradable token.</li>
+          <li><strong>Honest numbers.</strong> Break-even curves and treasury stress tests across bull, base, bear and replayed historical Bitcoin paths decide what is sustainable, so the plan does not depend on a price view.</li>
+        </ul>
+      </section>
+
+      <section id="stack">
+        <h2>The entire stack</h2>
+        <p>
+          Everything below is open-source software, self-hosted wherever practical, and it is the same stack I run my own life on. I publish the shape, not the map: no addresses, hostnames or secrets, and the layers are listed from the bottom up.
+        </p>
+        <div class="table-wrap">
+          <table class="layers">
+            <thead><tr><th>layer</th><th>what is in it</th></tr></thead>
+            <tbody>
+              <tr><td>9 · The practice</td><td>XYOGA and the Aegis network: contracts, teachers, hosts and clients. Content and distribution on X.</td></tr>
+              <tr><td>8 · Agents</td><td>The Aegis of Xyogists <span class="tt">∀(Χ)</span>, about 25 Grok agents with narrow lanes: infrastructure and security, ledger and books, contracts, research, quant, video and audio, social, sales, task management. Grok-powered agents do the reasoning and coordination; open-weight models served on my own hardware handle private context. I am the only approver.</td></tr>
+              <tr><td>7 · Applications</td><td>Timespace and Sat Market; the contract and pricing pipeline; the Bitcoin block clock and its read-only API; internal dashboards; static LaTeX-style sites like this one.</td></tr>
+              <tr><td>6 · Data</td><td>A shared Bitcoin data hub on my home server: one-minute price, hashrate and block data from my own node, a read-only API so every agent reads the same number, nightly exports in open formats, and an energy-based research model of Bitcoin’s production cost.</td></tr>
+              <tr><td>5 · Services</td><td>BTCPay Server for payments, with Lightning where it fits; Nextcloud for files and calendar; Matrix for chat; self-hosted search; ntfy for phone pings; document signing; Caddy serving static sites under a strict self-only content-security policy.</td></tr>
+              <tr><td>4 · Identity and network</td><td>A Headscale mesh built on WireGuard, deny-by-default with per-device tags; admin access only over the mesh and only with a hardware security key. Authentik single sign-on with passkeys in front of every internal app.</td></tr>
+              <tr><td>3 · Bitcoin base</td><td>A full validating Bitcoin node, with my own index and block explorer so lookups never leak; a Monero node; solo mining through my own node, published as solo-mining-stack.</td></tr>
+              <tr><td>2 · Operating systems</td><td>Debian-family Linux on the servers, GrapheneOS on the phone, full-disk encryption on every endpoint.</td></tr>
+              <tr><td>1 · Hardware and keys</td><td>A home server as the core node; a small rented server for public sites that holds nothing private; a separate laptop sandboxed for the agents; a hardened phone; hardware security keys. My Bitcoin keys stay with me, and no agent ever holds or sees a private key.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <h3 class="sub">Rules that run through every layer</h3>
+        <ul>
+          <li><strong>Open source or it does not ship.</strong> Closed-source dependencies are listed and replaced over time; no big-tech clouds, no trackers, no third-party scripts or fonts.</li>
+          <li><strong>Own the keys.</strong> Keys, seeds and passwords never appear in chat, logs or code.</li>
+          <li><strong>Humans approve, agents prepare.</strong> Agents draft, test and review; production changes need a single-use go-ahead, and anything with root is run by me.</li>
+          <li><strong>Least privilege.</strong> Agents are read-only by default; writes are reviewed and approved once, with a backup first and an undo path.</li>
+          <li><strong>Time in blocks.</strong> Every agent states durations in Bitcoin blocks first, then the regular unit, using <a href="https://github.com/xyogism/timespace-units">timespace-units</a>.</li>
+        </ul>
+        <p>
+          Reference builds of the public parts are open: <a href="https://github.com/xyogism/sovereign-stack">sovereign-stack</a>, <a href="https://github.com/xyogism/solo-mining-stack">solo-mining-stack</a> and <a href="https://github.com/xyogism/aegis-status">aegis-status</a>.
+        </p>
+      </section>
+
+      <section id="roadmap">
+        <h2>Where it is all going</h2>
+        <p>
+          The through-line is one idea carried further each time: measure a life in sats and blocks, keep the keys, let agents do the preparing and keep the human as the approver. This is the order I am working in.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>track</th><th>next</th><th>then</th></tr></thead>
+            <tbody>
+              <tr><td>Timespace</td><td><em>In progress:</em> finish rotating the encryption key; ship the approved-wallets list; recurring costs; keep shrinking the review deck as approved rules take over. Also: gap-free history for every account, and RPC contracts modelled in the ledger.</td><td><em>Next:</em> multi-user and household support, so partners share a view while each keeps their own analysis; read-only, privacy-preserving views of sat-denominated totals. <em>Later, speculative:</em> goal paths with probabilities, a calendar view that asks “is this worth my time?”, mobile apps, and possibly a hosted Timespace for other people (an idea, not decided).</td></tr>
+              <tr><td>Contracts</td><td>A peer-to-peer contract site with Bitcoin checkout and a first end-to-end test contract; automated daily repricing on my own server.</td><td>A per-teacher dashboard, key-signed contracts, and the satsanctified structure finished and stress-tested.</td></tr>
+              <tr><td>Data and public goods</td><td>Rebuild satmarket.world as the standalone public education site. The Bitcoin block clock goes fully public with a documented read-only API; the data hub moves behind single sign-on, with encrypted, versioned backups.</td><td>More open sovereign-stack references; the data hub packaged so others can run their own copy.</td></tr>
+              <tr><td>Network and keys</td><td>Segment the network so the agents sit in a narrow zone that reaches exactly one authenticated door; scoped, expiring access for outside collaborators.</td><td>Key-based login and contract signing with Bitcoin signatures instead of passwords; the agent co-signer, a 2-of-2 multisig with one key held by me and one by an agent.</td></tr>
+              <tr><td>Agents</td><td>One shared task list for every agent; an attention and compute log to measure what the team costs and where its attention goes.</td><td>Separate people’s assistants working safely beside mine in shared rooms, and a stronger Aegis playbook as models improve.</td></tr>
+              <tr><td>Practice and writing</td><td>A physical home for XYOGA, the membership structure settled; a new Decretum.</td><td>Teachers outside my studio running on the same network.</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p>
+          One date anchors the horizon: my current pricing basis holds until the next halving, at block 1,050,000 (about April 2028), when I reconfigure every value relation in the enterprise.
+        </p>
+      </section>
+
       <section id="video">
         <h2>The post-quantum Bitcoin video</h2>
         <p>
@@ -100,9 +295,9 @@
         <h2>Upcoming</h2>
         <ul>
           <li>A new Decretum book.</li>
-          <li>An investor portal with live sovereign-stack demos.</li>
+          <li>A value relationship portal with live sovereign-stack demos.</li>
           <li>XYOGA, a yoga studio.</li>
-          <li>An agent attention / token / energy log: measuring what the agent team costs and where its attention goes.</li>
+          <li>An agent attention and compute log: measuring what the agent team costs and where its attention goes.</li>
         </ul>
       </section>
 
